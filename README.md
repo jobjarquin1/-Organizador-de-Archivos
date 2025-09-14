@@ -13,7 +13,8 @@ Este proyecto en **Python** organiza automáticamente los archivos de una carpet
 python file_organizer.py
 
 # Ingresar la ruta que desea organizar
- Organizador de Archivos
+ Organizador de Archivos:
+ 
 Ingrese la ruta de la carpeta a organizar: C:\Users\Manuel\Downloads
 /imagenes
 /documentos
